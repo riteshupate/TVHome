@@ -262,7 +262,7 @@ public class MainActivity extends Activity {
         ringSd.addState(new int[]{android.R.attr.state_focused}, focused);
         ringSd.addState(new int[]{}, new ColorDrawable(Color.TRANSPARENT));
         ring.setBackground(ringSd);
-        ring.setDuplicateParentState(true);
+        ring.setDuplicateParentStateEnabled(true);
         card.addView(ring, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
